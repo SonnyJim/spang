@@ -21,3 +21,7 @@ Run the game from the repository root so it can find its assets under `data/`:
 ```
 
 The score server is built as `build/spang_srv`.
+
+## Display
+
+The game uses a 640×480 logical resolution and automatically scales to the detected native display resolution in fullscreen. It uses aspect-ratio-preserving letterboxing for displays that are wider or taller than 4:3.

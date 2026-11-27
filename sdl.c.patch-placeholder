@@ -1,0 +1,8 @@
+#include "spang.h"
+int fire, left, right, up, down, smartbomb, pause = 0;
+extern int running;
+
+const int JOYSTICK_DEAD_ZONE = 8000;
+
+static void input_read_pause (void)
+{
