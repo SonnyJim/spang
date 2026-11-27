@@ -1,0 +1,7 @@
+# Build output
+/build/
+
+# Binaries and intermediate objects from the legacy Makefiles
+/spang
+/spang_srv
+/**/*.o
